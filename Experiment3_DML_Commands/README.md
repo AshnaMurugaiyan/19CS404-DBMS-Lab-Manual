@@ -47,123 +47,158 @@ SELECT column1, column2 FROM table_name WHERE condition;
 ```
 **Question 1**
 --
--- Paste Question 1 here
+<img width="758" height="217" alt="image" src="https://github.com/user-attachments/assets/1496cf70-4f5b-41e2-bd0f-2a13c6e57519" />
+
 
 ```sql
--- Paste your SQL code below for Question 1
+--UPDATE products 
+SET availability = availability * 2
+WHERE product_id = 1;
 ```
 
 **Output:**
 
-![Output1](output.png)
+<img width="1238" height="342" alt="image" src="https://github.com/user-attachments/assets/09dc6360-9f34-4c78-b537-b12f91723bfe" />
 
 **Question 2**
 ---
--- Paste Question 2 here
+-- <img width="996" height="212" alt="image" src="https://github.com/user-attachments/assets/3b76341c-3017-42ae-8b71-fe095bac83fc" />
+
 
 ```sql
--- Paste your SQL code below for Question 2
+-- UPDATE products 
+SET product_name = 'Grapefruit'
+WHERE product_id = 4;
 ```
 
 **Output:**
+<img width="1213" height="337" alt="image" src="https://github.com/user-attachments/assets/5e5be890-7c79-4e0a-a812-820404da017a" />
 
-![Output2](output.png)
+
 
 **Question 3**
 ---
--- Paste Question 3 here
+-- <img width="1261" height="647" alt="image" src="https://github.com/user-attachments/assets/72964c17-5650-4453-a04d-0df2f7c2f892" />
+
+
 
 ```sql
--- Paste your SQL code below for Question 3
+-- UPDATE EMPLOYEES 
+SET EMAIL = 'not available',
+COMMISSION_PCT = 0.55
+WHERE DEPARTMENT_ID = 110;
 ```
 
 **Output:**
 
-![Output3](output.png)
+<img width="1272" height="460" alt="image" src="https://github.com/user-attachments/assets/567eb4f1-43fb-4233-b2c4-568e2e5c7344" />
+
 
 **Question 4**
 ---
--- Paste Question 4 here
+-- <img width="1228" height="742" alt="image" src="https://github.com/user-attachments/assets/1c9d7737-2557-474f-96bb-3e3697d4abac" />
+
 
 ```sql
--- Paste your SQL code below for Question 4
+--UPDATE employees
+SET first_name = 'John'
+WHERE department_id = 80 AND commission_pct < 0.35;
 ```
 
 **Output:**
+<img width="1305" height="562" alt="image" src="https://github.com/user-attachments/assets/70c76faf-51fc-47d9-8f3d-e3ed12c40e02" />
 
-![Output4](output.png)
+
 
 **Question 5**
 ---
--- Paste Question 5 here
+-- <img width="1047" height="451" alt="image" src="https://github.com/user-attachments/assets/b2a5c2ce-68c6-4675-8deb-a1fa042d3000" />
+
 
 ```sql
--- Paste your SQL code below for Question 5
+--UPDATE sales 
+SET total_sell_price = quantity * sell_price
+WHERE product_id = 10;
 ```
 
 **Output:**
+<img width="1302" height="541" alt="image" src="https://github.com/user-attachments/assets/d4f9a7b1-b9a1-4642-8527-9f0a34ab7508" />
 
-![Output5](output.png)
+
 
 **Question 6**
 ---
--- Paste Question 6 here
+-- <img width="726" height="518" alt="image" src="https://github.com/user-attachments/assets/30a6f9aa-c92c-49d5-9412-6735b87d8bbe" />
+
 
 ```sql
--- Paste your SQL code below for Question 6
+-- DELETE FROM Doctors 
+WHERE last_name IS NULL;
 ```
 
 **Output:**
+<img width="1270" height="717" alt="image" src="https://github.com/user-attachments/assets/f199e1b8-8522-47bd-9e20-38a8b392c252" />
 
-![Output6](output.png)
+
 
 **Question 7**
 ---
--- Paste Question 7 here
+-- <img width="755" height="440" alt="image" src="https://github.com/user-attachments/assets/6e963e7c-512f-449f-8f60-c9bb1c83a032" />
+
 
 ```sql
--- Paste your SQL code below for Question 7
+-- DELETE FROM Surgeries WHERE surgery_id = 3;
 ```
 
 **Output:**
+<img width="1306" height="397" alt="image" src="https://github.com/user-attachments/assets/19c072e0-6ac5-4614-a775-2d9e8560e296" />
 
-![Output7](output.png)
 
 **Question 8**
 ---
--- Paste Question 8 here
+-- <img width="1267" height="451" alt="image" src="https://github.com/user-attachments/assets/a641c480-461a-4f46-b0d6-8a483e98e073" />
+
 
 ```sql
--- Paste your SQL code below for Question 8
+-- DELETE FROM customer 
+WHERE CUST_CITY != 'New York' AND OUTSTANDING_AMT > 5000;
 ```
 
 **Output:**
+<img width="1312" height="622" alt="image" src="https://github.com/user-attachments/assets/d6a37db8-2263-4ce1-b772-82678c59c951" />
 
-![Output8](output.png)
 
 **Question 9**
 ---
--- Paste Question 9 here
+-- <img width="1285" height="466" alt="image" src="https://github.com/user-attachments/assets/20590341-e41a-4c82-8d29-993ad9bac0e7" />
+
 
 ```sql
--- Paste your SQL code below for Question 9
+-- DELETE FROM Customer 
+WHERE GRADE = 2
+AND CUST_NAME LIKE 'M%'
+AND PAYMENT_AMT < 3000;
 ```
 
 **Output:**
+<img width="1352" height="436" alt="image" src="https://github.com/user-attachments/assets/4f95a52d-25e7-4bc2-8075-37c27776af6b" />
 
-![Output9](output.png)
 
 **Question 10**
 ---
--- Paste Question 10 here
+-- <img width="1277" height="460" alt="image" src="https://github.com/user-attachments/assets/063fdf0e-a4d9-44f8-941a-9fa3298a8486" />
+
 
 ```sql
--- Paste your SQL code below for Question 10
+--DELETE FROM Customer 
+WHERE (GRADE = 3 OR AGENT_CODE = 'A008')
+AND OUTSTANDING_AMT < 5000;
 ```
 
 **Output:**
+<img width="1276" height="465" alt="image" src="https://github.com/user-attachments/assets/89633dbc-8ff3-4fcf-bec6-97e757494c54" />
 
-![Output10](output.png)
+
 
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
