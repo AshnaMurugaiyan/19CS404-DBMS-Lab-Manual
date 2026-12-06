@@ -1,4 +1,4 @@
-<img width="6648" height="3604" alt="image" src="https://github.com/user-attachments/assets/2b20d0b8-eb48-48a2-9736-675a54ac5d69" /># ER Diagram Workshop – Submission Template
+# ER Diagram Workshop – Submission Template
 
 ## Objective
 To understand and apply ER modeling concepts by creating ER diagrams for real-world applications.
