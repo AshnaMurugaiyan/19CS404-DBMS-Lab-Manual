@@ -29,11 +29,11 @@ FlexiFit Gym wants a database to manage its members, trainers, and fitness progr
 
 | Entity | Attributes (PK, FK) | Notes |
 |--------|--------------------|-------|
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
-|        |                    |       |
+| Member | member_id (PK), name, membership_type|Member details|
+| Program|program_id (PK), program_name|Fitness programs|
+| Trainer | trainer_id (PK), trainer_name | Trainer details|
+|Training_Session |session_id (PK), member_id (FK), trainer_id (FK)| Session details |
+| Payment |payment_id (PK), member_id (FK), amount|Payment details|
 
 ### Relationships and Constraints
 
