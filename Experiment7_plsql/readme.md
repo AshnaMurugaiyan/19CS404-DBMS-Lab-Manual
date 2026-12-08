@@ -38,7 +38,7 @@ END;
 Greater number is: 80
 
 ## Program 
-
+```
 SET SERVEROUTPUT ON;
 
 DECLARE 
@@ -52,11 +52,11 @@ BEGIN
     END IF; 
 END; 
 /
+```
  ## Output
 
  <img width="327" height="250" alt="image" src="https://github.com/user-attachments/assets/bbc4f877-4948-4d4e-81dd-8a9cfc4ac629" />
 
----
 
 ## 2. Write a PL/SQL program to Calculate Sum of First N Natural Numbers
 
@@ -70,6 +70,7 @@ END;
 Sum of first 10 natural numbers is: 55
 
 ## Program 
+```
 SET SERVEROUTPUT ON;
 
 DECLARE
@@ -85,11 +86,12 @@ BEGIN
     DBMS_OUTPUT.PUT_LINE('Sum of first 10 natural numbers is: ' || total);
 END;
 /
+```
 ## Output 
 
 <img width="333" height="256" alt="image" src="https://github.com/user-attachments/assets/264ea9d3-4564-479d-a311-b0cd0d93e9b6" />
 
----
+
 
 ## 3. Write a PL/SQL program to generate Fibonacci series
 
@@ -104,7 +106,7 @@ n = 7
 Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8
 
 ## Program 
-
+```
 SET SERVEROUTPUT ON;
 
 DECLARE
@@ -125,12 +127,12 @@ BEGIN
     DBMS_OUTPUT.NEW_LINE;
 END;
 /
-
+```
 ## Output 
 
 <img width="322" height="263" alt="image" src="https://github.com/user-attachments/assets/8d3d4a46-e19f-4bb6-b43e-e1996c38d0a9" />
 
----
+
 
 ## 4. Write a PL/SQL Program to display the number in Reverse Order
 
@@ -144,7 +146,7 @@ n = 1535
 Reversed number is 5351
 
 ## Program 
-
+```
 SET SERVEROUTPUT ON;
 
 DECLARE
@@ -161,12 +163,13 @@ BEGIN
     DBMS_OUTPUT.PUT_LINE('Reversed number is: ' || rev);
 END;
 /
+```
 
 ## Output
 
 <img width="330" height="252" alt="image" src="https://github.com/user-attachments/assets/1b3bd983-e35e-4194-9369-8d084473b5d7" />
 
----
+
 
 ## 5. Write a PL/SQL program to find the largest of three numbers
 
@@ -180,7 +183,7 @@ a = 10, b = 9, c = 15
 Largest of three number is 15
 
 ## Program 
-
+```
 SET SERVEROUTPUT ON;
 
 DECLARE
@@ -197,11 +200,14 @@ BEGIN
     END IF;
 END;
 /
-
+```
 ## Output
 
 <img width="327" height="247" alt="image" src="https://github.com/user-attachments/assets/1bbbef48-0b94-4131-a26f-cd345b299a22" />
 
-```
+
+
+
+
 ## RESULT
 Thus, the PL/SQL programs using variables, conditionals, and loops were executed successfully.
