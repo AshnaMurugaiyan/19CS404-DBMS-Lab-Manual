@@ -41,16 +41,16 @@ Greater number is: 80
 
 SET SERVEROUTPUT ON;
 
-DECLARE
-    a NUMBER := 50;
-    b NUMBER := 80;
-BEGIN
-    IF a > b THEN
-        DBMS_OUTPUT.PUT_LINE('Greater number is: ' || a);
-    ELSE
-        DBMS_OUTPUT.PUT_LINE('Greater number is: ' || b);
-    END IF;
-END;
+DECLARE 
+    a NUMBER := 50; 
+    b NUMBER := 80; 
+BEGIN 
+    IF a > b THEN 
+        DBMS_OUTPUT.PUT_LINE('Greater number is: ' || a); 
+    ELSE 
+        DBMS_OUTPUT.PUT_LINE('Greater number is: ' || b); 
+    END IF; 
+END; 
 /
  ## Output
 
