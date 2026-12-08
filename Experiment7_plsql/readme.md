@@ -38,7 +38,7 @@ END;
 Greater number is: 80
 
 ## Program 
-```
+```sql
 SET SERVEROUTPUT ON;
 
 DECLARE 
@@ -70,7 +70,7 @@ END;
 Sum of first 10 natural numbers is: 55
 
 ## Program 
-```
+```sql
 SET SERVEROUTPUT ON;
 
 DECLARE
@@ -106,7 +106,7 @@ n = 7
 Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8
 
 ## Program 
-```
+```sql
 SET SERVEROUTPUT ON;
 
 DECLARE
@@ -146,7 +146,7 @@ n = 1535
 Reversed number is 5351
 
 ## Program 
-```
+```sql
 SET SERVEROUTPUT ON;
 
 DECLARE
@@ -183,7 +183,7 @@ a = 10, b = 9, c = 15
 Largest of three number is 15
 
 ## Program 
-```
+```sql
 SET SERVEROUTPUT ON;
 
 DECLARE
