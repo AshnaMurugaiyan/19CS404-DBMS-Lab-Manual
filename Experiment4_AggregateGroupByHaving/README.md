@@ -55,15 +55,23 @@ ORDER BY Specialty;
 
 **Question 2**
 ---
-
-
+How many medical records were created in each month?
 ```sql
--- Paste your SQL code below for Question 2
+SELECT 
+strftime('%Y-%m',Date) AS Month,
+COUNT(*) AS TotalRecords
+FROM
+MedicalRecords
+GROUP BY
+Month
+ORDER BY
+Month;
 ```
 
 **Output:**
+<img width="625" height="501" alt="image" src="https://github.com/user-attachments/assets/7bb2c46b-f80e-4154-a363-2035dd0528e5" />
 
-![Output2](output.png)
+
 
 **Question 3**
 ---
