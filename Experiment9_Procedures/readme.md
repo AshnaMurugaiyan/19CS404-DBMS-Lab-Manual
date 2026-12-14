@@ -232,9 +232,7 @@ Multiplication table of 5:
 5 x 3 = 15  
 ...  
 5 x 10 = 50
-<img width="423" height="391" alt="image" src="https://github.com/user-attachments/assets/b0819a56-68d3-4f76-b13e-216828c714b4" />
-
-
+<img width="423" height="391" alt="image" src="https://github.com/user-attachments/assets/f4d97da3-4972-4133-a0a4-3d765bc87b37" />
 
 ## RESULT
 Thus, the PL/SQL programs using procedures and functions were written, compiled, and executed successfully.
